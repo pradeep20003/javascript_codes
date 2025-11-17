@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+              <label for="UserName">UserName</label>
+        <input type="text" placeholder="enter your Name" id="UserName">
+<br>
+           <label for="Mobile">Mobile</label>
+        <input type="tel" placeholder="enter your phone number" id="Mobile">
+<br>
+        <label for="email">Email</label>
+        <input type="email" placeholder="enter your mail" id="email">
+<br>
+         <label for="pass">Password</label>
+        <input type="password" placeholder="enter your password" id="pass"> <br>
+           <label for="age">Age</label>
+        <input type="number" placeholder="enter your age" id="age">
+<br>
+        <button id="login">login</button>
+<br>
+
+
+        <!-- for data get/fetch -->
+         <input type="email" placeholder="enter email data for data get" id="email1"> <br>
+         <button id="getdata">GetData</button>
+    </form>
+    <p id="result"></p>
+    <script>
+        // <!-- for data store -->
+
+        const login =document.getElementById("login");
+        login.onclick = function(event){
+            const email = document.getElementById("email").value
+             const pass = document.getElementById("pass").value
+             const UserName  = document.getElementById("UserName").value
+             const Mobile = document.getElementById("Mobile").value
+             const age = document.getElementById("age").value
+            
+             const person ={
+                UserName: UserName,
+                Mobile: Mobile,
+                pass :pass,
+                age:age
+             }
+             window.localStorage.setItem(email,JSON.stringify(person));
+             alert("Data saved successfully......")
+        }
+
+
+             //for data get 
+             const getData =document.getElementById("getdata")
+             getData.onclick= function(e){
+                e.preventDefault(); // html bydefault refresh behaviour
+                const email1= document.getElementById("email1").value
+                const userData = window.localStorage.getItem(email1);
+
+                if(userData !==null){
+                  const obj =  JSON.parse(userData)
+                    document.getElementById("result").innerText = "password " +obj.pass + "UserName"+ obj.UserName + " Mobile"+ obj.Mobile + "Age"+obj.age;
+
+                }else{
+                     document.getElementById("result").innerText ="data not found";
+                }
+             }
+        
+    </script>
+</body>
+</html>
+
+
+

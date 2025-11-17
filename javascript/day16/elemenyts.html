@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="container">
+      hy
+      <p id="p1"></p>
+      <p id="p2"></p>
+      whitespace
+    </div>
+
+    <script>
+      const container = document.getElementById("container");
+      const p1 = document.getElementById("p1");
+      const p2 = document.getElementById("p2");
+
+      console.log(container.firstChild);  //it gives text means first space 
+    //   console.log(container.firstElementChild);  //it gives tag ex:-p means first space 
+
+    //   console.log(container.lastChild);   //it gives text in the last space 
+    //   console.log(container.lastElementChild);  //it gives tag ex:-p means last  
+
+    //   console.log(p1.nextSibling);     //text
+    //   console.log(p1.nextElementSibling);   //p2
+    //   console.log(p1.parentElement);      // div
+
+    //   //children
+    //   console.log(container.children);   //  p1 p2
+    //   console.log(container.childNodes);    // p1 p2  text  
+
+    </script>
+  </body>
+</html>

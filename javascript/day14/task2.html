@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="brand">Car Brand</label>
+        <input type="text" placeholder="Enter car brand" id="brand">
+        <br>
+         <label for="model">Car Model</label>
+        <input type="text" placeholder="Enter car model" id="model">
+        <br>
+         <label for="color">Car color</label>
+        <input type="text" placeholder="Enter car color" id="color">
+        <br>
+         <label for="price">Car Price</label>
+        <input type="number" placeholder="Enter car price" id="price">
+        <br>
+        <button id="btn">Button</button>
+<br>
+          <input type="text" placeholder="enter brand data for data get" id="brand1"> <br>
+         <button id="getdata">GetData</button>
+    </form>
+    <p id="result"></p>
+
+    <script>
+        let login = document.getElementById("btn")
+        login.onclick = function(e){
+             let brand =document.getElementById("brand").value
+         let model =document.getElementById("model").value
+         let color =document.getElementById("color").value
+           let price =document.getElementById("price").value
+
+           let car ={
+            model: model,
+            color:color,
+            price:price,
+           }
+           window.sessionStorage.setItem(brand, JSON.stringify(car))
+           alert("your data save succsessfully")
+        }
+    
+
+         const getData =document.getElementById("getdata")
+             getData.onclick= function(e){
+                e.preventDefault(); // html bydefault refresh behaviour
+                const brand1= document.getElementById("brand1").value
+                const userData = window.sessionStorage.getItem(brand1);
+
+                if(userData !==null){
+                  const res =  JSON.parse(userData)
+                    document.getElementById("result").innerText = " Model" + res.model + "color"+ res.color + " price"+ res.price;
+
+                }else{
+                     document.getElementById("result").innerText ="data not found";
+                }
+             }
+    </script>
+</body>
+</html>
