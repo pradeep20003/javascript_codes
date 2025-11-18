@@ -8,6 +8,9 @@
 // let arr1 = new Array(10,20,30);
 // console.log(arr1);
 
+// let arr = Array.of(2,3,4)
+// console.log(arr);
+
 // //acess the element from the array
 
 // let hobbies =['reading', 'writing', 'playing cricket'];
@@ -115,24 +118,24 @@
 
 
 
-function checkPalindrome(arr) {
-  let start = 0;
-  let end = arr.length - 1;
+// function checkPalindrome(arr) {
+//   let start = 0;
+//   let end = arr.length - 1;
 
-  while (start < end) {
-    if (arr[start] === arr[end]) {
-      console.log("yes");
-      return;
-    }
-    start++;
-    end--;
-  }
-  console.log("no");
-}
+//   while (start < end) {
+//     if (arr[start] === arr[end]) {
+//       console.log("yes");
+//       return;
+//     }
+//     start++;
+//     end--;
+//   }
+//   console.log("no");
+// }
 
-// Examples:
-checkPalindrome([1, 2, 3, 2, 1]);  // Yes
-checkPalindrome([1, 2, 3, 4, 5]);  // No
+// // Examples:
+// checkPalindrome([1, 2, 3, 2, 1]);  // Yes
+// checkPalindrome([1, 2, 3, 4, 5]);  // No
 
 
 

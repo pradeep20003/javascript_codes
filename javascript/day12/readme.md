@@ -24,6 +24,9 @@ we can write the String in three ways :-
 16.join('')
 
 
+
+https://chatgpt.com/c/69121f18-6a9c-8320-93bd-caa5aa3fef   ///interview questions at here 
+
 JavaScript String Methods – Intermediate Level Questions
 1. Take a string input from the user and convert only the first and last character to uppercase using string methods.
 2. Given a sentence, check whether it starts with 'The' and ends with a period ('.').

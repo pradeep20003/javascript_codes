@@ -13,6 +13,9 @@
 13.objects and its properties 
 14.spread and rest 
 15.localsession and storagesession and cookies
+16.dom and dom methods 
+17.elements  and events in javascript
+
 
 
 

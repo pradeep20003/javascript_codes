@@ -61,7 +61,6 @@ Prompt the user to enter n numbers (ask for n first), store them in an array, th
 
 <!-- let arr =[1,2,3,4,5];
 let sum=0;
-
 for(let i=0; i<arr.length; i++){
   sum= sum+ arr[i];
 }
@@ -120,7 +119,7 @@ User inputs n numbers into an array. Then create and output a new array containi
 
 Similar to #4 but output a new array of only the negative numbers.
 
-<!-- function PositiveNegative(arr){
+<!--  function PositiveNegative(arr){
     const Negative =[];
     const Positive =[];
 
@@ -136,7 +135,7 @@ Similar to #4 but output a new array of only the negative numbers.
 }
 
 let arr=[200, 300, -400, -1, 3, 4, -9,-8];
-let result =PositiveNegative(arr);
+let result =PositiveNegative(arr); -->
 console.log("Positives:", result.Positive);
 console.log("Negative:", result.Negative); -->
 
@@ -509,6 +508,9 @@ User inputs numbers. Then sort the array by frequency of each element (lowest fr
 
 User inputs numbers. Then find an index where the sum of numbers to the left equals the sum of numbers to the right (excluding the index). Output that index if exists, else output “none”.
 
+
+
+
 <!-- que:- compare two array equal or not -->
 <!-- function arraysEqual(a, b) {
   if (a.length !== b.length) return false;
@@ -531,3 +533,15 @@ console.log(arraysEqual(arr1, arr3)); // false -->
 <!-- or=============================
  -->
 <!-- const isEqual = JSON.stringify(arr1) === JSON.stringify(arr2); -->
+
+
+<!-- intersection of two array  -->
+<!-- function intersect(arr1, arr2) {
+  return arr1.filter(item => arr2.includes(item));
+}
+
+// Example:
+const a = [1, 2, 3, 4, 5];
+const b = [3, 4, 5, 6, 7];
+console.log(intersect(a, b)); // [3, 4, 5] -->
+

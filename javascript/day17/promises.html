@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let myPromise = new Promise((resolve, reject) => {
+        //     let day ="morning"
+        //     if(day ==="morning"){
+        //         resolve("it is morning")
+        //     }else{
+        //         console.log("it is not morning");  
+        //     }
+        // })  
+        // myPromise.then((data)=>{
+        //     console.log(data);  
+        // }).catch((error)=>{
+        //     console.log(error);
+        // })
+
+
+
+        function fetchUserData(userId){
+            return new Promise((res, rej) =>{
+                console.log("fetching user data from the server ");
+
+                setTimeout(() => {
+                    const users ={
+                      1: {name: "ayush", age:22, city:"indore"},
+                      2: {name: "Pradeep", age:20, city:"rewa"},
+                      3: {name: "ravi", age:21, city:"satna"},
+                    };
+
+                    if(users[userId]){
+                        res(users[userId]);
+                    }
+                    else{
+                        rej("user id is not found on server....")
+                    }
+                }, 3000);     
+            });
+        }
+
+        fetchUserData(3).then((user)=>{
+            console.log("data recieved succesfully");
+             console.log("userName", user.name);
+              console.log("age", user.age);
+               console.log("city", user.city);
+        }).catch((err)=>{
+            console.log(err);
+        }).finally(()=>{
+            console.log("request completed (connection close)");
+        })
+    </script>
+</body>
+</html>

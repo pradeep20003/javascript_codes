@@ -1,4 +1,3 @@
-let num =  [100,200,300];
- for(let value in num){
-    console.log(value);
- }
+ = ['apple','banana','mango','orange','banana'];
+//  let find = fruits.indexOf('banana',2);
+//  console.log(find);

@@ -17,11 +17,11 @@
 //   console.log(a);
 
 
-if(true){
-    let a =10;
-    console.log(a);   
-}
-  console.log(a);
+// if(true){
+//     let a =10;
+//     console.log(a);   
+// }
+//   console.log(a);
 
   
 // if(true){
@@ -75,5 +75,14 @@ if(true){
 // const b=10;
 // const b=20;
 // console.log(b);
+
+
+
+
+
+console.log("2" -"2");  //0
+console.log(2 -"2"); //0
+console.log("2" -2);  //0
+
 
 

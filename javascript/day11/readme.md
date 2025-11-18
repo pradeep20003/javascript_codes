@@ -77,11 +77,9 @@ For each original index i, compute where it will go after rotation: (i + k) % n,
 Return the new rotated array.
 
 Time complexity: O(n). Space complexity: O(n) (because of the extra array). -->
-4. Remove a given value.
 
-User inputs numbers into array, then prompts for a value v. Remove all occurrences of v from the array and output the resulting array.
 
-5. Unique values that appear once
+4. Unique values that appear once
 
 User inputs numbers. Then output only those numbers which appear exactly once in the array.
 
@@ -102,7 +100,7 @@ for(let i=0; i<arr.length; i++){
   }
 } -->
 
-6. Pair sum equals target
+5. Pair sum equals target
 
 User inputs numbers into array, then inputs a target sum T. Output yes if there is any pair of distinct elements in the array whose sum equals T; otherwise output “no”.
 <!-- function pairSumBrute(arr, target) {
@@ -121,15 +119,7 @@ console.log(pairSumBrute([2, 7, 11, 15], 9));  // [0,1]
 console.log(pairSumBrute([3, 1, 5, 7, 5, 9], 10)); // maybe [0,3] -->
 
 
-7. Subarray with max sum (Kadane’s)
-
-User enters numbers (can be negative too). Then find the maximum subarray sum (contiguous) and output that sum.
-
-8. Count inversions (basic)
-
-User enters numbers into array. Then count how many inversions (i < j but a[i] > a[j]) there are. Output the count.
-
-9. Find duplicates & their counts   // dairy me 26que
+6. Find duplicates & their counts   
 
 User inputs numbers. Then output each unique number which appears more than once along with how many times it appears.
 
@@ -150,15 +140,8 @@ for(let i=0; i<arr.length; i++){
   }
 } -->
 
-10. Sort array by frequency 
 
-User inputs numbers. Then sort the array by frequency of each element (lowest frequency elements first). Output the sorted result (ties can be broken arbitrarily or by value).
-
-11. Balance array sums
-
-User inputs numbers. Then find an index where the sum of numbers to the left equals the sum of numbers to the right (excluding the index). Output that index if exists, else output “none”.
-
-12. ascending order in an array through bubble sort
+7. ascending order in an array through bubble sort
 <!-- let arr= [3,5,2,7,8,9];
 for(let i=0; i<arr.length; i++){
   for(let j=0; j<arr.length -1; j++){
@@ -170,6 +153,18 @@ for(let i=0; i<arr.length; i++){
   }
 }
 console.log(arr); -->
+
+8. Remove a given value.
+
+User inputs numbers into array, then prompts for a value v. Remove all occurrences of v from the array and output the resulting array.
+
+9. Subarray with max sum (Kadane’s)
+
+User enters numbers (can be negative too). Then find the maximum subarray sum (contiguous) and output that sum.
+
+10. Sort array by frequency 
+
+User inputs numbers. Then sort the array by frequency of each element (lowest frequency elements first). Output the sorted result (ties can be broken arbitrarily or by value).
 
 
 

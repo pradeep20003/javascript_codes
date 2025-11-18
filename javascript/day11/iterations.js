@@ -87,11 +87,10 @@
 // }
 
 
-
 // map , filter , reduce , some and every
 
 //map:- it will iterate on each and every element, 
-// we can perform any type of operation on the elemnts.
+// we can perform any type of operation on the elemnts.  it give  A new array &copy of the array
 
 // let arr12 =[1,2,3,4,5,6];
 // let map1 = arr12.map((num)=>{
@@ -100,13 +99,13 @@
 // console.log(map1);
 
 
-//filter :- it will filter the element based on the condition.
+//filter :- it will filter the element based on the condition.  it give  A new array
 
-// let arr12 =[1,2,3,4,5,6];
-// let filter1 = arr12.filter((num)=>{
-//     return num%2===0;
-// })
-// console.log(filter1);
+let arr12 =[1,2,3,4,5,6];
+let filter1 = arr12.filter((num)=>{
+    return num%2===0;
+})
+console.log(filter1);
 
 //reduce :- it will give the result in the single value.
 
@@ -157,14 +156,14 @@
 // let arr1= [10,20,30];
 // arr1.shift();
 // console.log(arr1);
+
 // 3️⃣ Searching (indexOf, includes)
 
 // • Given let fruits = ['apple','banana','mango','orange','banana']
 // • Find the index of 'banana' starting from position 2.
-
-//  let fruits = ['apple','banana','mango','orange','banana'];
-//  let find = fruits.indexOf('banana',2);
-//  console.log(find);
+ let fruits = ['apple','banana','mango','orange','banana'];
+ let find = fruits.indexOf('banana',2);
+ console.log(find);
 
 // • Check if 'grapes' exists in the array using includes().
 //  let fruits = ['apple','banana','mango','orange','banana'];
