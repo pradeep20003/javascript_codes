@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<form>
+    <label for="email">Email</label>
+    <input type="email" placeholder="enter your mail" id="email"><br>
+    <label for="pass">Password</label>
+    <input type="password" placeholder="enter your password" id="pass"><br>
+    <label for="age">Age</label>
+    <input type="number" placeholder="enter your age" id="age"><br>
+    <label for="address">Address</label>
+    <input type="text" placeholder="enter your address" id="address"><br>
+    <button type="button" id="login">login</button>
+    <br>
+    <input type="email" placeholder="Enter email to fetch data" id="emailFetch"><br>
+    <button type="button" id="fetchDataBtn">Fetch Data by Email</button>
+</form>
+<div id="tableContainer"></div>
+<script>
+    // Store data
+    document.getElementById("login").onclick = function() {
+        const email = document.getElementById("email").value;
+        const pass = document.getElementById("pass").value;
+        const age  = document.getElementById("age").value
+        const address = document.getElementById("address").value
+
+             const person ={
+                pass :pass,
+                age :age,
+                address :address
+               
+             }
+         window.localStorage.setItem(email,JSON.stringify(person));
+         alert("Data saved successfully......")
+    };
+
+    // Fetch data by email and display as table
+    document.getElementById("fetchDataBtn").onclick = function() {
+        const emailFetch = document.getElementById("emailFetch").value;
+        const password = localStorage.getItem(emailFetch);
+        let table = "<table border='1'><tr><th>Email</th><th>Password</th><th>age</th><th>address</th></tr>";
+        if(password !== null){
+             const obj =  JSON.parse(password)
+            table += `<tr><td>${emailFetch}</td>
+                <td>${obj.pass}</td>
+                <td>${obj.age}</td>
+                <td>${obj.address}</td>
+                </tr>`;
+        } else {
+            table += `<tr><td colspan="2">Data not found for email: ${emailFetch}</td></tr>`;
+        }
+        table += "</table>";
+        document.getElementById("tableContainer").innerHTML = table;
+    }
+</script>
+
+</body>
+</html>

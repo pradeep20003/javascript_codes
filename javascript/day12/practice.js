@@ -67,32 +67,311 @@
 // let rev = str.split('').reverse().join('');
 // console.log(str === rev ? "Palindrome" : "Not Palindrome");
 
-// 10. Repeat a user-given string N times using repeat(), where N is also taken from user input.
-// 11. Extract the domain name from an email address (e.g., 'user@gmail.com' → 'gmail.com') using substring() or slice().
+// 10. Extract the domain name from an email address (e.g., 'user@gmail.com' → 'gmail.com') using substring() or slice().
     // let email ="user@gmail.com"
     // let domain = email.substring(email.indexOf("@")+1);
     // console.log(domain);
     
-// 12. Replace the first occurrence of 'debug' with 'learn' in the sentence 'debug debug debug shala'.
+// 11. Replace the first occurrence of 'debug' with 'learn' in the sentence 'debug debug debug shala'.
 // let str ='debug debug debug shala'
 // console.log(str.replace("debug", "learn"));
 
-// 13. Find the middle character of a string using length and charAt().
+// 12. Find the middle character of a string using length and charAt().
 
 // let str = "HelloWorld";
 // let mid = Math.floor(str.length / 2); 
 // let result= str.charAt(mid);
 // console.log(result);
 
-// 14. Convert a multiline template string into an array of individual lines using split().
+// 13. Convert a multiline template string into an array of individual lines using split().
 // let text = `my name is pradeep
 // i am from rewa
 // i live in indore`;
 // let lines = text.split('\n');  // Split by newline character
 // console.log("Array of lines:", lines);
 
-// 15. Combine two strings in lowercase and uppercase alternately (first lowercase, second uppercase).
+// 14. Combine two strings in lowercase and uppercase alternately (first lowercase, second uppercase).
 // let str1 = "pradeep";
 // let str2 = "singh"
 // let result = str1.toLowerCase() + " " + str2.toUpperCase();
 // console.log(result);
+
+
+
+// 15.Sort digits in ascending order
+// let num = prompt("Enter a number:");
+// let sorted = num.split('').sort().join('');
+// console.log("Sorted digits:", sorted);
+
+// 16.Count the number of uppercase letters in a string.
+// let str = "Pradeep Singh";
+// let count = 0;
+// for (let ch of str) if (ch >= 'A' && ch <= 'Z') count++;
+// console.log("Uppercase letters:", count); //2
+
+
+// 17.Sum of digits in a number
+// let num = "1234554";
+// let sum = 0;
+// for (let d of num) sum += +d;
+// console.log("Sum of digits:", sum);
+
+//18. Find largest digit
+
+// let num = "12345678";
+// let num1= num.split('')
+// let max = 0;
+// for (let d of num1) 
+//     if (d > max) 
+//         max = d;
+// console.log("Largest digit:", max);
+
+// 19.reverse the string and another que is check palindeone 
+// let str="pradeep singh";
+// let rev=" ";
+// for(let i=0; i<str.length; i++){
+// rev = str.charAt(i) + rev;
+// }
+// console.log(rev)
+// console.log((rev===str) ? "palindrone" : "not palindrone");
+
+//20. reverse the word 
+// let str="pradeep hello debugshala";
+// let str2= str.split(' ').reverse().join(" ");
+// console.log(str2);
+
+//21.reverse all letters 
+// function reverseString(str) {
+//   let res = "";
+//   for (let i = str.length - 1; i >= 0; i--) {
+//     res += str[i];
+//   }
+//   return res;
+// }
+
+// let str="pradeep hello debugshala";
+// console.log(reverseString(str));
+
+
+
+// 22. find the index of the ravi
+// let arr = [
+//   { name: "pradeep", age: 21, address: "indore" },
+//   { name: "ravi",    age: 22, address: "rewa"   },
+//   { name: "piyush",  age: 23, address: "delhi"  }
+// ];
+
+// 23. Use findIndex to locate the index based on the name property
+// const indexOfRavi = arr.findIndex(person => person.name === "ravi");
+
+// console.log(indexOfRavi);  // this will log: 1
+
+
+//24:- write the program find the unique char from the string
+// function uniqueChars(str) {
+//   const result = [];
+//   for (let i = 0; i < str.length; i++) {
+//     const ch = str[i];
+//     if (ch === " ") continue;                              // skip space if you want
+//     if (str.indexOf(ch) === str.lastIndexOf(ch)) {
+//       result.push(ch);
+//     }
+//   }
+//   return result;
+// }
+// console.log(uniqueChars("swiss")); // ["w","i"] 
+// console.log(uniqueChars("banana")); // ["b","n"]
+
+
+// 25.) Remove all duplicate characters from a string
+// function removeDuplicates(str) {
+//   let result = "";
+//   const seen = {};
+//   for (let i = 0; i < str.length; i++) {
+//     const ch = str[i];
+//     if (!seen[ch]) {
+//       seen[ch] = true;
+//       result += ch;
+//     }
+//   }
+//   return result;
+// }
+
+// // Example:
+// console.log(removeDuplicates("banana is")); // “ban”
+// console.log(removeDuplicates("aabbcc")); // “abc”
+
+
+
+// 26.count vowels in a string  ex:- "javascript" ->3
+// let str=  "javascript";
+// let count = 0;
+// for (let ch of str) {
+//   if ("aeiou".includes(ch)) {
+//    count++;
+//   }
+// }
+// console.log( count);
+
+//27. Convert number to string and count vowels (numerical string mix)
+// let input ="1c423ebbiou";
+// // Convert to string (in case user enters a number)
+// let str = input.toString();
+// let str2=str.toLowerCase();
+// let count = 0;
+// for (let ch of str2) {
+//   if ("aeiou".includes(ch)) count++;
+// }
+// console.log("Vowel count:", count);
+
+//28. count words in a sentence 
+// let str1=  "javascript is high level language";
+// let str2 = str1.split(' ')
+// let count =0;
+// for(let i=0; i<str2.length; i++){
+//    count++;
+// }
+// console.log(count)
+
+
+
+//29:- write the program occurance of each character from the string
+// let str = "pradeep is a good boy";
+// let arr = str.split('');
+// let freq = {};
+
+// for (let i = 0; i < arr.length; i++) {
+//   let ch = arr[i];
+//   if (ch === " ") {
+//     continue;
+//   } else {
+//     // if this character already counted, increment, else set to 1
+//     if (freq[ch]) {
+//       freq[ch]++;
+//     } else {
+//       freq[ch] = 1;
+//     }
+//   }
+// }
+// console.log(freq);
+
+//30:- write the program occurance of each character from the string
+// let str = "pradeep is a good boy";
+// let arr = str.split('');
+// for(let i=0; i<arr.length; i++){
+//   let count =0;
+//   for(let j=0;j<arr.length; j++){
+//     if(arr[i]==arr[j] && i>j){
+//       break;
+//     }
+//      if (arr[i] === " ") {
+//     continue;
+//   } 
+//     if(arr[i]==arr[j]){
+//       count++;
+//     }
+//   }
+//   if(count>0){
+//     console.log( arr[i], count);
+//   }
+// }
+
+// 31. Capitalize the first letter of each word
+// let str = "hello world from javascript";
+// let result = str
+//   .split(" ")
+//   .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+//   .join(" ");
+// console.log(result); // "Hello World From Javascript"
+
+// 32. Find the longest word in a sentence
+// let str = "I love JavaScript programming";
+// let words = str.split(" ");
+// let longest = words.reduce((a, b) => (a.length > b.length ? a : b));
+// console.log(longest); // "programming"
+
+//////////////////////////OR////////////////////////
+// let sentence = "Enter a sentence:";
+// let words = sentence.split(" ");
+// let longest = "";
+
+// for (let word of words) {
+//   if (word.length > longest.length) {
+//     longest = word;
+//   }
+// }
+
+// console.log("The longest word is:", longest);
+
+
+// 33. Sort characters alphabetically
+// let str = "javascript";
+// console.log(str.split("").sort().join("")); // "aacijprstv"
+
+// let str = "Javascript";
+// let sorted = str.toLowerCase().split("").sort().join("");
+// console.log(sorted); // "aacijprstv"
+
+// 34. Check if two strings are anagrams
+// let str1 = "listen";
+// let str2 = "silent";
+// let isAnagram =
+//   str1.split("").sort().join("") === str2.split("").sort().join("");
+// console.log(isAnagram); // true
+
+
+// 35.Check if a given string is a palindrome
+
+// function isPalindrome(str) {
+//   let i = 0, j = str.length - 1;
+//   while (i < j) {
+//     if (str[i] !== str[j]) {
+//       return false;
+//     }
+//     i++;
+//     j--;
+//   }
+//   return true;
+// }
+
+
+//36.Count the number of vowels in a string
+
+// function countVowels(str) {
+//   const vowels = { a:1,e:1,i:1,o:1,u:1,
+//                    A:1,E:1,I:1,O:1,U:1 };
+//   let count = 0;
+//   for (let i = 0; i < str.length; i++) {
+//     if (vowels[str[i]]) count++;
+//   }
+//   return count;
+// }
+// let str ="aaeeiouuu";
+// console.log(countVowels(str))
+
+//37. Count the number of consonants in a string
+
+// function countConsonants(str) {
+//   const vowels = { a:1,e:1,i:1,o:1,u:1,
+//                    A:1,E:1,I:1,O:1,U:1 };
+//   let count = 0;
+//   for (let i = 0; i < str.length; i++) {
+//     const ch = str[i];
+//     if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) {
+//       if (!vowels[ch]) count++;
+//     }
+//   }
+//   return count;
+// }
+// str="pradeep"
+// console.log(countConsonants(str))
+
+//38. Remove all vowels from a string.
+// let str = prompt("Enter a string:");
+// console.log(str.replace(/[aeiouAEIOU]/g, ""));
+
+// 39. Count uppercase letters
+// let str = prompt("Enter a string:");
+// let count = 0;
+// for (let ch of str) if (ch >= 'A' && ch <= 'Z') count++;
+// console.log("Uppercase letters:", count);

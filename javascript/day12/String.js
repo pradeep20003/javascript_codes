@@ -79,66 +79,28 @@ let s7 ='pradeep'
 // console.log(s7.replaceAll("bug", "fix"));
 
 
-// 20. Capitalize the first letter of each word
-// let str = "hello world from javascript";
-// let result = str
-//   .split(" ")
-//   .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-//   .join(" ");
-// console.log(result); // "Hello World From Javascript"
+// Check if one string is a substring of another string (without built‐in methods)
 
-// 25. Find the longest word in a sentence
-// let str = "I love JavaScript programming";
-// let words = str.split(" ");
-// let longest = words.reduce((a, b) => (a.length > b.length ? a : b));
-// console.log(longest); // "programming"
-
-
-// 28. Sort characters alphabetically
-let str = "javascript";
-console.log(str.split("").sort().join("")); // "aacijprstv"
-
-// let str = "Javascript";
-// let sorted = str.toLowerCase().split("").sort().join("");
-// console.log(sorted); // "aacijprstv"
-
-// 29. Check if two strings are anagrams
-// let str1 = "listen";
-// let str2 = "silent";
-// let isAnagram =
-//   str1.split("").sort().join("") === str2.split("").sort().join("");
-// console.log(isAnagram); // true
+function isSubstring(s, t) {
+  if (t.length > s.length) return false;
+  for (let i = 0; i <= s.length - t.length; i++) {
+    let j = 0;
+    while (j < t.length && s[i + j] === t[j]) {
+      j++;
+    }
+    if (j === t.length) return true;
+  }
+  return false;
+}
+console.log(isSubstring("hello world", "world"))
 
 // 19. Remove all non-alphabet characters
-let str2 = "He!@#123llo";
-console.log(str2.replace(/[^a-zA-Z]/g, "")); // "Hello"
-
-// Sum of digits in a number
-// let num = prompt("Enter a number:");
-// let sum = 0;
-// for (let d of num) sum += +d;
-// console.log("Sum of digits:", sum);
-
 
 // Reverse digits of a number
 
 // Check palindrome number
 
 // Count even and odd digits
-
-// Find largest digit
-// let num = "12345678";
-// let num1= num.split('')
-// let max = 0;
-// for (let d of num1) 
-//     if (d > max) 
-//         max = d;
-// console.log("Largest digit:", max);
-
-////////////////////////or///////////////////////
-// let num = "12345678";
-// let max = Math.max(...num.split('').map(Number));
-// console.log("Largest digit:", max);
 
 // Find smallest digit
 
@@ -170,16 +132,6 @@ console.log(str2.replace(/[^a-zA-Z]/g, "")); // "Hello"
 
 // Check if number is perfect
 
-// Convert number to string and count vowels (numerical string mix)
-// let input ="1c423ebbiou";
-// // Convert to string (in case user enters a number)
-// let str = input.toString();
-// let str2=str.toLowerCase();
-// let count = 0;
-// for (let ch of str2) {
-//   if ("aeiou".includes(ch)) count++;
-// }
-// console.log("Vowel count:", count);
 
 // Check if string contains only digits////////////////////////
 
@@ -194,14 +146,11 @@ console.log(str2.replace(/[^a-zA-Z]/g, "")); // "Hello"
 // Count alphabets, digits, and symbols//////////////////////////////
 
 // Count repeated digits//////////////////////////////////////
-
-// Sort digits in ascending order
-// let num = prompt("Enter a number:");
-// let sorted = num.split('').sort().join('');
-// console.log("Sorted digits:", sorted);
+// Count the number of digits in a string.////////////////////////////
 
 
-////////////////////////////or/////////////////////////
+
+////////////////////////////or/////////////////////////   saste que 
 // Count the number of characters in a string.
 
 // Convert a string to uppercase.
@@ -236,34 +185,10 @@ console.log(str2.replace(/[^a-zA-Z]/g, "")); // "Hello"
 
 // Remove all spaces from a string.
 
-// Count the number of digits in a string.
-// let str = prompt("Enter a string:");
-// let count = 0;
-// for (let ch of str) if (!isNaN(ch) && ch !== " ") count++;
-// console.log("Digits:", count);
-
-
-// Count the number of uppercase letters in a string.
-// let str = prompt("Enter a string:");
-// let count = 0;
-// for (let ch of str) if (ch >= 'A' && ch <= 'Z') count++;
-// console.log("Uppercase letters:", count);
-
-
 // Count the number of lowercase letters in a string.
 
+
 // Count the number of special characters in a string.
-
-// Remove all vowels from a string.
-// let str = prompt("Enter a string:");
-// console.log(str.replace(/[aeiouAEIOU]/g, ""));
-
-
-// Replace a specific character in a string with another character.
-// let str = prompt("Enter a string:");
-// let oldCh = prompt("Character to replace:");
-// let newCh = prompt("Replace with:");
-// console.log(str.replaceAll(oldCh, newCh));
 
 
 // Count the number of consonants in a string.
@@ -272,18 +197,9 @@ console.log(str2.replace(/[^a-zA-Z]/g, "")); // "Hello"
 
 // Check if all characters in a string are digits.
 
-// Remove duplicate characters from a string.
 
-// Find the longest word in a sentence.
 
-// let sentence = prompt("Enter a sentence:");
-// let words = sentence.split(" ");
-// let longest = "";
-
-// for (let word of words) {
-//   if (word.length > longest.length) {
-//     longest = word;
-//   }
-// }
-
-// console.log("The longest word is:", longest);
+// let num = "123489";
+// let sum = 0;
+// for (let d of num) if (d % 2 == 0) sum += +d;
+// console.log("Sum of even digits:", sum);

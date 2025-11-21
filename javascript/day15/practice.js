@@ -12,7 +12,7 @@
 //     if(count>0){
 //     console.log(arr[i] + "appears" + count);
 // }
-// }4
+// }
 
 // let arr =[ 1,2,3,4,4,5,6,2,3,4,5,]
 // for(let i=0; i<arr.length; i++){
@@ -72,38 +72,20 @@
 
 
 //que:- write the program find the unique char from the string
-function uniqueChars(str) {
-  const counts = {};
-  // count occurrences
-  for (let i = 0; i < str.length; i++) {
-    const ch = str[i];
-    counts[ch] = (counts[ch] || 0) + 1;
-  }
-  // collect characters whose count is 1
-  const result = [];
-  for (let i = 0; i < str.length; i++) {
-    const ch = str[i];
-    if (counts[ch] === 1) {
-      result.push(ch);
-    }
-  }
-  return result;
-}
+// function uniqueChars(str) {
+//   const result = [];
+//   for (let i = 0; i < str.length; i++) {
+//     const ch = str[i];
+//     if (ch === " ") continue;                              // skip space if you want
+//     if (str.indexOf(ch) === str.lastIndexOf(ch)) {
+//       result.push(ch);
+//     }
+//   }
+//   return result;
+// }
+// console.log(uniqueChars("swiss")); // ["w","i"] 
+// console.log(uniqueChars("banana")); // ["b","n"]
 
-// Example:
-console.log(uniqueChars("swiss")); // ["w","i"]
-console.log(uniqueChars("banana")); // ["b","n"]
-
-//que:- write the program occurance of each character from the string
-function charOccurrences(str) {
-  const counts = {};
-  for (let i = 0; i < str.length; i++) {
-    const ch = str[i];
-    counts[ch] = (counts[ch] || 0) + 1;
-  }
-  // return the counts object
-  return counts;
-}
 
 // 1) Remove all duplicate characters from a string
 // function removeDuplicates(str) {
@@ -125,4 +107,67 @@ function charOccurrences(str) {
 
 
 
+// 1.count vowels in a string  ex:- "javascript" ->3
+//2. count words in a sentence 
+//3.multiply by 5 of each number and return the array using the map method 
 
+// let str=  "javascript";
+// let count = 0;
+// for (let ch of str) {
+//   if ("aeiou".includes(ch)) {
+//    count++;
+//   }
+// }
+// console.log( count);
+
+
+// let str1=  "javascript is high level language";
+// let str2 = str1.split(' ')
+// let count =0;
+// for(let i=0; i<str2.length; i++){
+//    count++;
+// }
+// console.log(count)
+
+
+
+//que:- write the program occurance of each character from the string
+// let str = "pradeep is a good boy";
+// let arr = str.split('');
+// let freq = {};
+
+// for (let i = 0; i < arr.length; i++) {
+//   let ch = arr[i];
+//   if (ch === " ") {
+//     continue;
+//   } else {
+//     // if this character already counted, increment, else set to 1
+//     if (freq[ch]) {
+//       freq[ch]++;
+//     } else {
+//       freq[ch] = 1;
+//     }
+//   }
+// }
+// console.log(freq);
+
+//que:- write the program occurance of each character from the string
+// let str = "pradeep is a good boy";
+// let arr = str.split('');
+// for(let i=0; i<arr.length; i++){
+//   let count =0;
+//   for(let j=0;j<arr.length; j++){
+//     if(arr[i]==arr[j] && i>j){
+//       break;
+//     }
+//      if (arr[i] === " ") {
+//     continue;
+//   } 
+//     if(arr[i]==arr[j]){
+//       count++;
+//     }
+//   }
+//   if(count>0){
+//     console.log( arr[i], count);
+//   }
+// }

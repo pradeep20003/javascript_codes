@@ -1,0 +1,27 @@
+[
+    {
+        "name" : "abhi",
+        "id" : 1,
+        "image" :"https://cdn.pixabay.com/photo/2023/06/02/15/39/church-8035968_640.jpg"
+    },
+    {
+        "name" : "anil",
+        "id" : 2,
+        "image" :"https://cdn.pixabay.com/photo/2023/06/02/15/39/church-8035968_640.jpg"
+    },
+    {
+        "name" : "raju",
+        "id" : 3,
+        "image" :"https://cdn.pixabay.com/photo/2023/06/02/15/39/church-8035968_640.jpg"
+    },
+    {
+        "name" : "vamshi",
+        "id" : 4,
+        "image" :"https://cdn.pixabay.com/photo/2023/06/02/15/39/church-8035968_640.jpg"
+    },
+    {
+        "name" : "bunty",
+        "id" : 5,
+        "image" :"https://cdn.pixabay.com/photo/2023/06/02/15/39/church-8035968_640.jpg"
+    }
+]

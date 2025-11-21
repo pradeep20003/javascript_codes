@@ -25,7 +25,7 @@ we can write the String in three ways :-
 
 
 
-https://chatgpt.com/c/69121f18-6a9c-8320-93bd-caa5aa3fef   ///interview questions at here 
+https://chatgpt.com/c/69121f18-6a9c-8320-93bd-caa5aa3fef03   ///interview questions at here 
 
 JavaScript String Methods – Intermediate Level Questions
 1. Take a string input from the user and convert only the first and last character to uppercase using string methods.
