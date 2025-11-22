@@ -15,10 +15,31 @@
 15.localsession and storagesession and cookies
 16.dom and dom methods 
 17.elements  and events in javascript
+18.promises 
+19. settimeout and setinterval
+20.async await
+21.closures and fetch api
+22.
 
 
 
 
+
+
+<!-- when we create ner repo then we will run this command 
+
+git init
+ git add . 
+git commit -m "first commit"
+git branch -M main
+for checking branch name:- git branch -a
+ git remote add origin https://github.com/pradeep20003/Web_tech_notes.git
+ git push -u origin main
+
+if you want to push the code in the existing repo
+ git add . 
+ git commit -m "chnages file" /// here we rename based on the changes files
+git push -->
 
 
 

@@ -9,7 +9,7 @@
 
 <form>
     <label for="email">Email</label>
-    <input type="email" placeholder="enter your mail" id="email"><br>
+    <input type="email" placeholder="enter your email" id="email"><br>
     <label for="pass">Password</label>
     <input type="password" placeholder="enter your password" id="pass"><br>
     <label for="age">Age</label>
@@ -34,7 +34,6 @@
                 pass :pass,
                 age :age,
                 address :address
-               
              }
          window.localStorage.setItem(email,JSON.stringify(person));
          alert("Data saved successfully......")
@@ -59,6 +58,5 @@
         document.getElementById("tableContainer").innerHTML = table;
     }
 </script>
-
 </body>
 </html>

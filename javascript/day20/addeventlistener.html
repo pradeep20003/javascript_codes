@@ -1,0 +1,61 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">button</button>
+    <script>
+       const btn= document.getElementById("btn");
+       btn.addEventListener("click",()=>{
+        alert("hy pradeep")
+       })
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .highlight{
+            color: red;
+            background-color: blue;
+        }
+        .hidden{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <button id="btn">submit</button> <br><br>
+    <button id="btn1">add</button>
+    <button id="btn2">remove</button>
+    <button id="btn3">toggle</button>
+
+    <script>
+        const btn = document.getElementById("btn");
+        const btn1 = document.getElementById("btn1");
+        const btn2 = document.getElementById("btn2");
+        const btn3 = document.getElementById("btn3");
+
+        btn1.onclick = function() {
+            btn.classList.add("highlight");
+        }
+
+        btn2.onclick = function() {
+            btn.classList.remove("highlight");
+        }
+
+        btn3.onclick = function() {
+            btn.classList.toggle("hidden");
+        }
+    </script>
+</body>
+</html>

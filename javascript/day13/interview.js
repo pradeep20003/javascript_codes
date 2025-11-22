@@ -40,3 +40,7 @@
 // . However, if you extract the method and call it standalone, this might default to undefined 
 // (in strict mode) or the global object (in non-strict mode). The binding of this depends
 //  on how the function is invoked, not where it is defined
+
+
+console.log('2'+2+2) //222
+console.log(2+2+'2') //42
