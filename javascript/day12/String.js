@@ -94,6 +94,25 @@ function isSubstring(s, t) {
 }
 console.log(isSubstring("hello world", "world"))
 
+// write the code of the longest palindromic substring 
+function longestPalindrome(s) {
+  let max = "";
+  for (let i = 0; i < s.length; i++) {
+    for (let j = i + 1; j <= s.length; j++) {
+      let sub = s.slice(i, j);
+      if (sub === sub.split('').reverse().join('') && sub.length > max.length) {
+        max = sub;
+      }
+    }
+  }
+  return max;
+}
+
+// Example usage:
+console.log(longestPalindrome("babad")); // Outputs "bab" or "aba"
+console.log(longestPalindrome("cbbd"));  // Outputs "bb"
+
+
 // 19. Remove all non-alphabet characters
 
 // Reverse digits of a number

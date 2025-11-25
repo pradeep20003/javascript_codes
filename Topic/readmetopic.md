@@ -19,7 +19,8 @@
 19. settimeout and setinterval
 20.async await
 21.closures and fetch api
-22.
+22.event loop , classlist , eventlistener ,this and super keyword,
+23. destructuring
 
 
 

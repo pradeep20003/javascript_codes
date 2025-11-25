@@ -213,6 +213,16 @@
 // }
 // console.log( count);
 
+
+//que:- print the vowel character in a string;
+// let str=  "jaaei ouu";
+// for (let ch of str) {
+//   if ("aeiou".includes(ch)) {
+//     console.log(ch)
+//    ch++;
+//   }
+// }
+
 //27. Convert number to string and count vowels (numerical string mix)
 // let input ="1c423ebbiou";
 // // Convert to string (in case user enters a number)
@@ -374,4 +384,46 @@
 // let str = prompt("Enter a string:");
 // let count = 0;
 // for (let ch of str) if (ch >= 'A' && ch <= 'Z') count++;
-// console.log("Uppercase letters:", count);
+// console.log("Uppercase letters:", count);  
+
+//40. Check if one string is a substring of another string (without built‐in methods)
+// function isSubstring(s, t) {
+//   if (t.length > s.length) return false;
+//   for (let i = 0; i <= s.length - t.length; i++) {
+//     let j = 0;
+//     while (j < t.length && s[i + j] === t[j]) {
+//       j++;
+//     }
+//     if (j === t.length) return true;
+//   }
+//   return false;
+// }
+// console.log(isSubstring("hello world", "world"))
+
+///////////////////////OR//////////////////////////////
+
+// function isSubstring(s, t) {
+//   return s.includes(t);
+// }
+// console.log(isSubstring("hello world", "world")); // true
+
+// //41. write the code of the longest palindromic substring 
+
+// function longestPalindrome(s) {
+//   let max = "";
+//   for (let i = 0; i < s.length; i++) {
+//     for (let j = i + 1; j <= s.length; j++) {
+//       let sub = s.slice(i, j);
+//       if (sub === sub.split('').reverse().join('') && sub.length > max.length) {
+//         max = sub;
+//       }
+//     }
+//   }
+//   return max;
+// }
+
+// // Example usage:
+// console.log(longestPalindrome("babad")); // Outputs "bab" or "aba"
+// console.log(longestPalindrome("cbbd"));  // Outputs "bb"
+
+

@@ -2,7 +2,7 @@
 // const y = window.fetch('task1.json');
 
 // y.then(response =>{
-//     return response.json();
+//     return response.json()
 // }).then(data =>{
 //     data.map(({name,id,image})=>{
 //         tbody.innerHTML += `<tr>

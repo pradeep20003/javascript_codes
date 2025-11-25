@@ -15,10 +15,10 @@
 
 
 // //example of array destructuring 
-// const num =[100, 200,300,400];
+const num =[100, 200,300,400];
 
-// const [a,b,c,d] = num;
-// console.log(a,b,c,d)
+const [a,b,c,e] = num;
+console.log(a,b,c,e)
 
 
 
