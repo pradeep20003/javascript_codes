@@ -27,6 +27,7 @@
 //     num = Math.floor(num/10);
 // }
 // console.log(sum);
+-
 //4. Find the largest digit in a given number using a while loop.  input number =  45732
 // let num =45732;
 // let largest=0;

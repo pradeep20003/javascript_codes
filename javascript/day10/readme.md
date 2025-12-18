@@ -314,7 +314,7 @@ console.log(moveZerosToEnd(arr));  // [1, 2, 3, 4, 0, 0, 0] -->
   for (let i = 0; i < arr.length; i++) {
     if (arr[i] !== 0) {
       // swap arr[i] and arr[nonZeroPos]
-      [arr[nonZeroPos], arr[i]] = [arr[i], arr[nonZeroPos]];
+      [ arr[nonZeroPos,arr[i]] = [ arr[i], arr[nonZeroPos]];
       nonZeroPos++;
     }
   }

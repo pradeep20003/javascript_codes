@@ -1,7 +1,7 @@
 const tbody = document.querySelector("tbody");
 console.log(tbody)
 
-const x= fetch("https://api.github.com/users")
+const x= fetch("https://jsonplaceholder.typicode.com/posts")
 
 x.then(response =>{
     return response.json();

@@ -58,8 +58,8 @@ const pen ={
 
 // //add the key and value 
 // pen.price = 10;
-console.log(pen);
-console.log(pen["color"]);
+// console.log(pen);
+// console.log(pen["color"]);
 
 // //update the value 
 // pen.color ="green";

@@ -61,9 +61,9 @@ let s7 ='pradeep'
 // console.log(s14.trim());
 
 // 12. charAt()
-// let s13 ="debugshala";
-// let char2=s13.charAt(4);
-// console.log(char2);
+let s13 ="debugshala";
+let char2=s13.charAt(4);
+console.log(char2);
 
 
 // 13. repeat()

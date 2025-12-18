@@ -98,7 +98,7 @@ console.log(300<=300);  //true
 
 //example of post Decrement 
 let a =10;
-let a1 = a-- + --a;
+let a1 = a-- + --a; 
 console.log(a1); //
 console.log(a); //
 

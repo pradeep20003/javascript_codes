@@ -22,7 +22,7 @@ finally{
 Event bubbling and event capturing :- 
 
 Event bubbling:-
-when you click a child element , the event fires from the chid to its parent.
+when you click a child element , the event fires from the child to its parent.
 
 Flow :- child -> parent -> grandParent
 

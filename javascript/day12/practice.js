@@ -183,7 +183,7 @@
 // console.log(uniqueChars("banana")); // ["b","n"]
 
 
-// 25.) Remove all duplicate characters from a string
+// 25.) Remove all duplicate characters from a string and print one time
 // function removeDuplicates(str) {
 //   let result = "";
 //   const seen = {};
@@ -198,7 +198,7 @@
 // }
 
 // // Example:
-// console.log(removeDuplicates("banana is")); // “ban”
+// console.log(removeDuplicates("banana")); // “ban”
 // console.log(removeDuplicates("aabbcc")); // “abc”
 
 

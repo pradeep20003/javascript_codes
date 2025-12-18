@@ -105,8 +105,9 @@
 // console.log(splice1);
 
 // 9.find :- based on the condition give the result (only one index result provide )
+// find return only one value if condition is true if condition is not met then it give undefined
 
-// let arr9 = [1,2,3,4,5,1,1,2,8];
+// let arr9 = [1,2,3,5,4,1,1,2,8];
 // let returnElement = arr9.find((value)=>{
 // return value>4;
 // })
@@ -114,7 +115,6 @@
 
 
 // 10.findIndex :- based on the condition give the result as index
-
 
 
 

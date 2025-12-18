@@ -167,3 +167,6 @@
 // • Create a function fetchData(callback) that simulates data fetching and executes the callback after completion.
 // • Write a function calculate(a, b, callback) that performs an operation (like add or subtract) using the callback.
 // • Define a function processArray(arr, callback) that applies the callback function to each element of the array.
+
+
+

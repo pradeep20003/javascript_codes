@@ -4,6 +4,7 @@ setTimeout(() => {
     console.log("5")
 }, 0);
 
+
 Promise.resolve().then(()=>{
     console.log("3");
 

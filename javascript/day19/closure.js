@@ -57,3 +57,17 @@ function CreateCounter(){
 const counter = CreateCounter();
 counter()
 counter()
+
+
+
+//function currying 
+function curriedSum(a){
+    return function(b){
+        return function(c){
+            return function(d){
+                 return a+ b+ d;
+            }
+        }
+    }
+}
+console.log(curriedSum(1)(2)(3)());
